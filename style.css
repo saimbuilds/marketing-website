@@ -1,0 +1,304 @@
+@font-face {
+  font-family: machine;
+  src: url(/3856NeueMachina.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.section1 {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+.section1 nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+.section1 nav .part2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.section1 nav .part2 h4 {
+  font-size: 20px;
+  font-weight: 500;
+  font-family: monospace;
+}
+.section1 nav .part2 button {
+  font-family: monospace;
+  padding: 10px 20px;
+  font-size: 20px;
+  background-color: transparent;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.section1 nav h1 {
+  font-size: 40px;
+}
+.section1 nav h1 i {
+  rotate: -10deg;
+  display: inline-block;
+  margin-right: 10px;
+}
+.section1 .center {
+  height: 70%;
+  width: 100%;
+  padding: 40px 60px;
+  display: flex;
+}
+.section1 .center .center-part1 {
+  height: 100%;
+  width: 40%;
+}
+.section1 .center .center-part1 h1 {
+  font-size: 85px;
+  font-family: machine;
+}
+.section1 .center .center-part1 p {
+  font-size: 20px;
+  width: 90%;
+  margin-top: 30px;
+}
+.section1 .center .center-part1 button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+  padding: 15px 30px;
+  margin-top: 30px;
+}
+.section1 .center .center-part2 {
+  height: 100%;
+  width: 60%;
+  position: relative;
+}
+.section1 .center .center-part2 img {
+  position: absolute;
+  right: 0%;
+  height: 90%;
+}
+.section1 .section1btm {
+  margin-top: 4rem;
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 60px;
+}
+.section1 .section1btm img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.section2 {
+  height: 100%;
+  width: 100%;
+  margin-top: 2rem;
+  padding: 30px 80px;
+}
+.section2 .services {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2rem;
+}
+.section2 .services h3 {
+  background-color: #b9ff66;
+  padding: 5px 10px;
+  font-size: 3rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+.section2 .services p {
+  width: 45%;
+  font-size: 1.4rem;
+}
+.section2 .container {
+  height: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 6rem;
+}
+.section2 .container .elem {
+  height: 40%;
+  width: 45%;
+  border: 1px solid black;
+  border-radius: 30px;
+  box-shadow: 0px 20px 0px black;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.section2 .container .elem .elem-left {
+  height: 100%;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.section2 .container .elem .elem-left h2 {
+  background-color: #b9ff66;
+  border-radius: 10px;
+  padding: 5px 10px;
+  width: 65%;
+  font-size: 1.7rem;
+}
+.section2 .container .elem .elem-left h4 {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+.section2 .container .elem .elem-left h4 i {
+  background-color: #2e2e2e;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+  font-weight: 500;
+  margin-right: 0.8rem;
+}
+.section2 .container .elem .elem-right {
+  height: 100%;
+  width: 60%;
+  position: relative;
+}
+.section2 .container .elem .elem-right img {
+  position: absolute;
+  right: 0%;
+  height: 100%;
+  aspect-ratio: 1/1;
+}
+.section2 .container .black {
+  background-color: #2e2e2e;
+}
+.section2 .container .black .elem-left h2 {
+  background-color: white;
+}
+.section2 .container .black .elem-left h4 {
+  color: white;
+}
+.section2 .container .black .elem-left h4 i {
+  background-color: white;
+  color: black;
+}
+.section2 .container .black .elem-right img {
+  filter: brightness(0) invert(1);
+}
+
+.section3 {
+  height: 100%;
+  width: 100%;
+  padding: 0px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+.section3 .things {
+  background-color: #f3f3f3;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 60px;
+  border-radius: 50px;
+  height: 30%;
+}
+.section3 .things .things-left {
+  height: 100%;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.section3 .things .things-left h3 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+.section3 .things .things-left p {
+  font-size: 1.2rem;
+}
+.section3 .things .things-left button {
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: #2e2e2e;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 1.5rem;
+}
+.section3 .things .things-right {
+  position: relative;
+  width: 50%;
+  height: 100%;
+}
+.section3 .things .things-right img {
+  position: absolute;
+  right: 0%;
+  height: 150%;
+}
+.section3 .case-study {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 60px;
+  gap: 4rem;
+}
+.section3 .case-study .top {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+.section3 .case-study .top h2 {
+  font-size: 2rem;
+  background-color: #b9ff66;
+  padding: 5px 10px;
+}
+.section3 .case-study .top p {
+  font-size: 1.2rem;
+}
+.section3 .case-study .btm {
+  display: flex;
+  background-color: #2e2e2e;
+  color: white;
+  justify-content: space-around;
+  padding: 40px 0px;
+  border-radius: 30px;
+}
+.section3 .case-study .btm .elem {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  width: 25%;
+}
+.section3 .case-study .btm .elem p {
+  font-size: 1.2rem;
+}
+.section3 .case-study .btm .elem h5 {
+  font-size: 1.5rem;
+  color: #b9ff66;
+  font-weight: 500;
+}
+.section3 .case-study .btm .elem h5 i {
+  font-size: 1.6rem;
+}
+.section3 .case-study .btm .elem2 {
+  padding: 0px 40px;
+  border-left: 1px solid white;
+  border-right: 1px solid white;
+}/*# sourceMappingURL=style.css.map */
