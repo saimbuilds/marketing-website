@@ -90,13 +90,13 @@ function page2Animation() {
   );
 }
 
-let tl3 = gsap.timeline({
+function page3Animation(){
+  let tl3 = gsap.timeline({
     scrollTrigger:{
         scroller:"body", 
         trigger: ".section3",
-        markers:true,
         start: "top 50%",
-        end: "top -10%",
+        end: "top 0%",
         scrub:2
     }
 })
@@ -125,9 +125,17 @@ tl3.from(".case-study .top", {
     opacity:0,
     x:-100
 })
-tl3.from(".case-study btm",{
+tl3.from(".case-study .btm",{
     opacity:0,
-    scale:0
+    scale:0,
+    duration: 0.8
 })
-// page1Animation();
-// page2Animation();
+tl3.from(".case-study .btm .elem", {
+  opacity:0,
+  y:20,
+  stagger:0.15
+})
+}
+page1Animation();
+page2Animation();
+page3Animation()
